@@ -1,0 +1,35 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LmsSystem", "LMS\LmsSystem.csproj", "{BBABD757-FEDF-C9F1-8078-FB707536EE63}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "LMS", "LMS", "{1056330D-E7ED-636E-D487-14786E55E509}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LmsSystem.Tests", "LMS\LmsSystem.Tests\LmsSystem.Tests.csproj", "{A32F400C-7866-DD7D-B322-478B43B1A966}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BBABD757-FEDF-C9F1-8078-FB707536EE63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBABD757-FEDF-C9F1-8078-FB707536EE63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BBABD757-FEDF-C9F1-8078-FB707536EE63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BBABD757-FEDF-C9F1-8078-FB707536EE63}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A32F400C-7866-DD7D-B322-478B43B1A966}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A32F400C-7866-DD7D-B322-478B43B1A966}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A32F400C-7866-DD7D-B322-478B43B1A966}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A32F400C-7866-DD7D-B322-478B43B1A966}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A32F400C-7866-DD7D-B322-478B43B1A966} = {1056330D-E7ED-636E-D487-14786E55E509}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F2857611-B93D-4D2D-A05E-C5FDC8B1082C}
+	EndGlobalSection
+EndGlobal
